@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/data.ts","./src/main.tsx","./src/vite-env.d.ts","./api/initialize-payment.ts","./api/verify-payment.ts"],"errors":true,"version":"5.9.3"}
